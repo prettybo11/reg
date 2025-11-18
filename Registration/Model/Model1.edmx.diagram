@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="51bf9a68829f4a35a55da49b824bf663" Name="Diagram1">
+        <EntityTypeShape EntityType="AtelllModel.Clients" Width="1.5" PointX="0.75" PointY="11.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.Employees" Width="1.5" PointX="3" PointY="28.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.Equipment" Width="1.5" PointX="3" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.Fittings" Width="1.5" PointX="3" PointY="4.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.MaintenanceRequests" Width="1.5" PointX="5.25" PointY="7.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.Materials" Width="1.5" PointX="0.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.MaterialSupplies" Width="1.5" PointX="3" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.MaterialUsage" Width="1.5" PointX="5.25" PointY="12.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.Models" Width="1.5" PointX="0.75" PointY="25.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.OrderAssignments" Width="1.5" PointX="5.25" PointY="15.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.Orders" Width="1.5" PointX="3" PointY="11.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.Positions" Width="1.5" PointX="0.75" PointY="28.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.Roles" Width="1.5" PointX="1.5" PointY="21.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.Statuses" Width="1.5" PointX="0.75" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.Suppliers" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="AtelllModel.Users" Width="1.5" PointX="1.5" PointY="17.25" IsExpanded="true" />
+        <AssociationConnector Association="AtelllModel.FK__Clients__UserID__4316F928" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Orders__ClientID__5EBF139D" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Employees__Posit__4F7CD00D" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Employees__UserI__5070F446" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Maintenan__Assig__571DF1D5" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__OrderAssi__Emplo__6A30C649" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Equipment__Statu__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Maintenan__Equip__5629CD9C" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Fittings__OrderI__6477ECF3" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Fittings__Status__656C112C" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Maintenan__Statu__5812160E" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__MaterialS__Mater__4BAC3F29" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__MaterialU__Mater__6E01572D" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Orders__Material__60A75C0F" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__MaterialS__Suppl__4CA06362" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__MaterialU__Order__6D0D32F4" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Orders__ModelID__5FB337D6" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__OrderAssi__Order__693CA210" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Orders__StatusID__619B8048" ManuallyRouted="false" />
+        <AssociationConnector Association="AtelllModel.FK__Users__RoleID__403A8C7D" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

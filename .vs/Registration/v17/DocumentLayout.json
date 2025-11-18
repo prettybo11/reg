@@ -1,0 +1,274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\79537\\Desktop\\Registration-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|c:\\users\\79537\\desktop\\registration-master\\registration\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\pages\\adminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\pages\\registration.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\pages\\registration.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\services\\captchagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\services\\captchagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\services\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\services\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\pages\\registration.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\pages\\registration.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|C:\\Users\\79537\\Desktop\\Registration-master\\registration\\model\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{92D3FA09-EB0A-4884-A2F5-A132C5441E6B}|Registration\\Registration.csproj|solutionrelative:registration\\model\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminPage.xaml",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\AdminPage.xaml",
+              "RelativeDocumentMoniker": "Registration\\Pages\\AdminPage.xaml",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\AdminPage.xaml",
+              "RelativeToolTip": "Registration\\Pages\\AdminPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-08T06:07:03.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\AdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "Registration\\Pages\\AdminPage.xaml.cs",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\AdminPage.xaml.cs",
+              "RelativeToolTip": "Registration\\Pages\\AdminPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:40:22.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\App.xaml",
+              "RelativeDocumentMoniker": "Registration\\App.xaml",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\App.xaml",
+              "RelativeToolTip": "Registration\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-08T06:48:06.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\App.config",
+              "RelativeDocumentMoniker": "Registration\\App.config",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\App.config",
+              "RelativeToolTip": "Registration\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-08T06:47:59.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Registration\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Registration\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAawB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T06:44:12.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthPage.xaml",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\AuthPage.xaml",
+              "RelativeDocumentMoniker": "Registration\\Pages\\AuthPage.xaml",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\AuthPage.xaml",
+              "RelativeToolTip": "Registration\\Pages\\AuthPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-08T06:05:39.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\AuthPage.xaml.cs",
+              "RelativeDocumentMoniker": "Registration\\Pages\\AuthPage.xaml.cs",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\AuthPage.xaml.cs",
+              "RelativeToolTip": "Registration\\Pages\\AuthPage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwGEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T06:05:37.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\ClientPage.xaml",
+              "RelativeDocumentMoniker": "Registration\\Pages\\ClientPage.xaml",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\ClientPage.xaml",
+              "RelativeToolTip": "Registration\\Pages\\ClientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-08T06:05:32.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\ClientPage.xaml.cs",
+              "RelativeDocumentMoniker": "Registration\\Pages\\ClientPage.xaml.cs",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\ClientPage.xaml.cs",
+              "RelativeToolTip": "Registration\\Pages\\ClientPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T06:05:29.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Registration.xaml",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\Registration.xaml",
+              "RelativeDocumentMoniker": "Registration\\Pages\\Registration.xaml",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\Registration.xaml",
+              "RelativeToolTip": "Registration\\Pages\\Registration.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-08T05:55:02.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Registration\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\MainWindow.xaml",
+              "RelativeToolTip": "Registration\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-08T05:47:27.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Registration.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\Registration.xaml.cs",
+              "RelativeDocumentMoniker": "Registration\\Pages\\Registration.xaml.cs",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Pages\\Registration.xaml.cs",
+              "RelativeToolTip": "Registration\\Pages\\Registration.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T05:49:14.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Services\\User.cs",
+              "RelativeDocumentMoniker": "Registration\\Services\\User.cs",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Services\\User.cs",
+              "RelativeToolTip": "Registration\\Services\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T05:47:25.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Services\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "Registration\\Services\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Services\\PasswordHasher.cs",
+              "RelativeToolTip": "Registration\\Services\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T05:47:21.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CaptchaGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Services\\CaptchaGenerator.cs",
+              "RelativeDocumentMoniker": "Registration\\Services\\CaptchaGenerator.cs",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Services\\CaptchaGenerator.cs",
+              "RelativeToolTip": "Registration\\Services\\CaptchaGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T05:47:17.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Model\\Model1.edmx",
+              "RelativeDocumentMoniker": "Registration\\Model\\Model1.edmx",
+              "ToolTip": "C:\\Users\\79537\\Desktop\\Registration-master\\Registration\\Model\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "Registration\\Model\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-08T05:50:38.034Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="AtelllModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Clients">
+    <Key>
+      <PropertyRef Name="ClientID" />
+    </Key>
+    <Property Name="ClientID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FirstName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="LastName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="MiddleName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Phone" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="UserID" Type="Int32" />
+    <NavigationProperty Name="Users" Relationship="Self.FK__Clients__UserID__4316F928" FromRole="Clients" ToRole="Users" />
+    <NavigationProperty Name="Orders" Relationship="Self.FK__Orders__ClientID__5EBF139D" FromRole="Clients" ToRole="Orders" />
+  </EntityType>
+  <EntityType Name="Employees">
+    <Key>
+      <PropertyRef Name="EmployeeID" />
+    </Key>
+    <Property Name="EmployeeID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="FirstName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="LastName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="MiddleName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="PositionID" Type="Int32" Nullable="false" />
+    <Property Name="Qualification" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="WorkSchedule" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="UserID" Type="Int32" />
+    <NavigationProperty Name="Positions" Relationship="Self.FK__Employees__Posit__4F7CD00D" FromRole="Employees" ToRole="Positions" />
+    <NavigationProperty Name="Users" Relationship="Self.FK__Employees__UserI__5070F446" FromRole="Employees" ToRole="Users" />
+    <NavigationProperty Name="MaintenanceRequests" Relationship="Self.FK__Maintenan__Assig__571DF1D5" FromRole="Employees" ToRole="MaintenanceRequests" />
+    <NavigationProperty Name="OrderAssignments" Relationship="Self.FK__OrderAssi__Emplo__6A30C649" FromRole="Employees" ToRole="OrderAssignments" />
+  </EntityType>
+  <EntityType Name="Equipment">
+    <Key>
+      <PropertyRef Name="EquipmentID" />
+    </Key>
+    <Property Name="EquipmentID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="EquipmentName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Type" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="StatusID" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Statuses" Relationship="Self.FK__Equipment__Statu__534D60F1" FromRole="Equipment" ToRole="Statuses" />
+    <NavigationProperty Name="MaintenanceRequests" Relationship="Self.FK__Maintenan__Equip__5629CD9C" FromRole="Equipment" ToRole="MaintenanceRequests" />
+  </EntityType>
+  <EntityType Name="Fittings">
+    <Key>
+      <PropertyRef Name="FittingID" />
+    </Key>
+    <Property Name="FittingID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="OrderID" Type="Int32" Nullable="false" />
+    <Property Name="FittingDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="StatusID" Type="Int32" Nullable="false" />
+    <Property Name="Notes" Type="String" MaxLength="300" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="Orders" Relationship="Self.FK__Fittings__OrderI__6477ECF3" FromRole="Fittings" ToRole="Orders" />
+    <NavigationProperty Name="Statuses" Relationship="Self.FK__Fittings__Status__656C112C" FromRole="Fittings" ToRole="Statuses" />
+  </EntityType>
+  <EntityType Name="MaintenanceRequests">
+    <Key>
+      <PropertyRef Name="RequestID" />
+    </Key>
+    <Property Name="RequestID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="EquipmentID" Type="Int32" Nullable="false" />
+    <Property Name="RequestDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Description" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="StatusID" Type="Int32" Nullable="false" />
+    <Property Name="AssignedTo" Type="Int32" />
+    <NavigationProperty Name="Employees" Relationship="Self.FK__Maintenan__Assig__571DF1D5" FromRole="MaintenanceRequests" ToRole="Employees" />
+    <NavigationProperty Name="Equipment" Relationship="Self.FK__Maintenan__Equip__5629CD9C" FromRole="MaintenanceRequests" ToRole="Equipment" />
+    <NavigationProperty Name="Statuses" Relationship="Self.FK__Maintenan__Statu__5812160E" FromRole="MaintenanceRequests" ToRole="Statuses" />
+  </EntityType>
+  <EntityType Name="Materials">
+    <Key>
+      <PropertyRef Name="MaterialID" />
+    </Key>
+    <Property Name="MaterialID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="MaterialName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Color" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Strength" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="UnitPrice" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <NavigationProperty Name="MaterialSupplies" Relationship="Self.FK__MaterialS__Mater__4BAC3F29" FromRole="Materials" ToRole="MaterialSupplies" />
+    <NavigationProperty Name="MaterialUsage" Relationship="Self.FK__MaterialU__Mater__6E01572D" FromRole="Materials" ToRole="MaterialUsage" />
+    <NavigationProperty Name="Orders" Relationship="Self.FK__Orders__Material__60A75C0F" FromRole="Materials" ToRole="Orders" />
+  </EntityType>
+  <EntityType Name="MaterialSupplies">
+    <Key>
+      <PropertyRef Name="SupplyID" />
+    </Key>
+    <Property Name="SupplyID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="MaterialID" Type="Int32" Nullable="false" />
+    <Property Name="SupplierID" Type="Int32" Nullable="false" />
+    <Property Name="SupplyDate" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Quantity" Type="Decimal" Precision="10" Scale="3" Nullable="false" />
+    <Property Name="TotalCost" Type="Decimal" Precision="10" Scale="2" />
+    <NavigationProperty Name="Materials" Relationship="Self.FK__MaterialS__Mater__4BAC3F29" FromRole="MaterialSupplies" ToRole="Materials" />
+    <NavigationProperty Name="Suppliers" Relationship="Self.FK__MaterialS__Suppl__4CA06362" FromRole="MaterialSupplies" ToRole="Suppliers" />
+  </EntityType>
+  <EntityType Name="MaterialUsage">
+    <Key>
+      <PropertyRef Name="UsageID" />
+    </Key>
+    <Property Name="UsageID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="OrderID" Type="Int32" Nullable="false" />
+    <Property Name="MaterialID" Type="Int32" Nullable="false" />
+    <Property Name="QuantityUsed" Type="Decimal" Precision="10" Scale="3" Nullable="false" />
+    <NavigationProperty Name="Materials" Relationship="Self.FK__MaterialU__Mater__6E01572D" FromRole="MaterialUsage" ToRole="Materials" />
+    <NavigationProperty Name="Orders" Relationship="Self.FK__MaterialU__Order__6D0D32F4" FromRole="MaterialUsage" ToRole="Orders" />
+  </EntityType>
+  <EntityType Name="Models">
+    <Key>
+      <PropertyRef Name="ModelID" />
+    </Key>
+    <Property Name="ModelID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ModelName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Description" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="BasePrice" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <NavigationProperty Name="Orders" Relationship="Self.FK__Orders__ModelID__5FB337D6" FromRole="Models" ToRole="Orders" />
+  </EntityType>
+  <EntityType Name="OrderAssignments">
+    <Key>
+      <PropertyRef Name="AssignmentID" />
+    </Key>
+    <Property Name="AssignmentID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="OrderID" Type="Int32" Nullable="false" />
+    <Property Name="EmployeeID" Type="Int32" Nullable="false" />
+    <Property Name="AssignedDate" Type="DateTime" Precision="0" />
+    <NavigationProperty Name="Employees" Relationship="Self.FK__OrderAssi__Emplo__6A30C649" FromRole="OrderAssignments" ToRole="Employees" />
+    <NavigationProperty Name="Orders" Relationship="Self.FK__OrderAssi__Order__693CA210" FromRole="OrderAssignments" ToRole="Orders" />
+  </EntityType>
+  <EntityType Name="Orders">
+    <Key>
+      <PropertyRef Name="OrderID" />
+    </Key>
+    <Property Name="OrderID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ClientID" Type="Int32" Nullable="false" />
+    <Property Name="ModelID" Type="Int32" />
+    <Property Name="IsCustom" Type="Boolean" Nullable="false" />
+    <Property Name="CustomDescription" Type="String" MaxLength="500" FixedLength="false" Unicode="true" />
+    <Property Name="MaterialID" Type="Int32" Nullable="false" />
+    <Property Name="UrgencyLevel" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="EstimatedCost" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="AdvancePayment" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="FinalCost" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="StatusID" Type="Int32" Nullable="false" />
+    <Property Name="CreatedDate" Type="DateTime" Precision="0" />
+    <Property Name="DueDate" Type="DateTime" Precision="0" />
+    <NavigationProperty Name="Clients" Relationship="Self.FK__Orders__ClientID__5EBF139D" FromRole="Orders" ToRole="Clients" />
+    <NavigationProperty Name="Fittings" Relationship="Self.FK__Fittings__OrderI__6477ECF3" FromRole="Orders" ToRole="Fittings" />
+    <NavigationProperty Name="Materials" Relationship="Self.FK__Orders__Material__60A75C0F" FromRole="Orders" ToRole="Materials" />
+    <NavigationProperty Name="MaterialUsage" Relationship="Self.FK__MaterialU__Order__6D0D32F4" FromRole="Orders" ToRole="MaterialUsage" />
+    <NavigationProperty Name="Models" Relationship="Self.FK__Orders__ModelID__5FB337D6" FromRole="Orders" ToRole="Models" />
+    <NavigationProperty Name="OrderAssignments" Relationship="Self.FK__OrderAssi__Order__693CA210" FromRole="Orders" ToRole="OrderAssignments" />
+    <NavigationProperty Name="Statuses" Relationship="Self.FK__Orders__StatusID__619B8048" FromRole="Orders" ToRole="Statuses" />
+  </EntityType>
+  <EntityType Name="Positions">
+    <Key>
+      <PropertyRef Name="PositionID" />
+    </Key>
+    <Property Name="PositionID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="PositionName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Employees" Relationship="Self.FK__Employees__Posit__4F7CD00D" FromRole="Positions" ToRole="Employees" />
+  </EntityType>
+  <EntityType Name="Roles">
+    <Key>
+      <PropertyRef Name="RoleID" />
+    </Key>
+    <Property Name="RoleID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="RoleName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Users" Relationship="Self.FK__Users__RoleID__403A8C7D" FromRole="Roles" ToRole="Users" />
+  </EntityType>
+  <EntityType Name="Statuses">
+    <Key>
+      <PropertyRef Name="StatusID" />
+    </Key>
+    <Property Name="StatusID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="StatusName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="StatusType" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Equipment" Relationship="Self.FK__Equipment__Statu__534D60F1" FromRole="Statuses" ToRole="Equipment" />
+    <NavigationProperty Name="Fittings" Relationship="Self.FK__Fittings__Status__656C112C" FromRole="Statuses" ToRole="Fittings" />
+    <NavigationProperty Name="MaintenanceRequests" Relationship="Self.FK__Maintenan__Statu__5812160E" FromRole="Statuses" ToRole="MaintenanceRequests" />
+    <NavigationProperty Name="Orders" Relationship="Self.FK__Orders__StatusID__619B8048" FromRole="Statuses" ToRole="Orders" />
+  </EntityType>
+  <EntityType Name="Suppliers">
+    <Key>
+      <PropertyRef Name="SupplierID" />
+    </Key>
+    <Property Name="SupplierID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SupplierName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="ContactInfo" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="MaterialSupplies" Relationship="Self.FK__MaterialS__Suppl__4CA06362" FromRole="Suppliers" ToRole="MaterialSupplies" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Name="UserID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Login" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="FirstName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="LastName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="MiddleName" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="RoleID" Type="Int32" Nullable="false" />
+    <Property Name="PasswordHash" Type="String" MaxLength="256" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="Clients" Relationship="Self.FK__Clients__UserID__4316F928" FromRole="Users" ToRole="Clients" />
+    <NavigationProperty Name="Employees" Relationship="Self.FK__Employees__UserI__5070F446" FromRole="Users" ToRole="Employees" />
+    <NavigationProperty Name="Roles" Relationship="Self.FK__Users__RoleID__403A8C7D" FromRole="Users" ToRole="Roles" />
+  </EntityType>
+  <Association Name="FK__Clients__UserID__4316F928">
+    <End Role="Users" Type="Self.Users" Multiplicity="0..1" />
+    <End Role="Clients" Type="Self.Clients" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="Clients">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Orders__ClientID__5EBF139D">
+    <End Role="Clients" Type="Self.Clients" Multiplicity="1" />
+    <End Role="Orders" Type="Self.Orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Clients">
+        <PropertyRef Name="ClientID" />
+      </Principal>
+      <Dependent Role="Orders">
+        <PropertyRef Name="ClientID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Employees__Posit__4F7CD00D">
+    <End Role="Positions" Type="Self.Positions" Multiplicity="1" />
+    <End Role="Employees" Type="Self.Employees" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Positions">
+        <PropertyRef Name="PositionID" />
+      </Principal>
+      <Dependent Role="Employees">
+        <PropertyRef Name="PositionID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Employees__UserI__5070F446">
+    <End Role="Users" Type="Self.Users" Multiplicity="0..1" />
+    <End Role="Employees" Type="Self.Employees" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="Employees">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Maintenan__Assig__571DF1D5">
+    <End Role="Employees" Type="Self.Employees" Multiplicity="0..1" />
+    <End Role="MaintenanceRequests" Type="Self.MaintenanceRequests" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Employees">
+        <PropertyRef Name="EmployeeID" />
+      </Principal>
+      <Dependent Role="MaintenanceRequests">
+        <PropertyRef Name="AssignedTo" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__OrderAssi__Emplo__6A30C649">
+    <End Role="Employees" Type="Self.Employees" Multiplicity="1" />
+    <End Role="OrderAssignments" Type="Self.OrderAssignments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Employees">
+        <PropertyRef Name="EmployeeID" />
+      </Principal>
+      <Dependent Role="OrderAssignments">
+        <PropertyRef Name="EmployeeID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Equipment__Statu__534D60F1">
+    <End Role="Statuses" Type="Self.Statuses" Multiplicity="1" />
+    <End Role="Equipment" Type="Self.Equipment" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Statuses">
+        <PropertyRef Name="StatusID" />
+      </Principal>
+      <Dependent Role="Equipment">
+        <PropertyRef Name="StatusID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Maintenan__Equip__5629CD9C">
+    <End Role="Equipment" Type="Self.Equipment" Multiplicity="1" />
+    <End Role="MaintenanceRequests" Type="Self.MaintenanceRequests" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Equipment">
+        <PropertyRef Name="EquipmentID" />
+      </Principal>
+      <Dependent Role="MaintenanceRequests">
+        <PropertyRef Name="EquipmentID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Fittings__OrderI__6477ECF3">
+    <End Role="Orders" Type="Self.Orders" Multiplicity="1" />
+    <End Role="Fittings" Type="Self.Fittings" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Orders">
+        <PropertyRef Name="OrderID" />
+      </Principal>
+      <Dependent Role="Fittings">
+        <PropertyRef Name="OrderID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Fittings__Status__656C112C">
+    <End Role="Statuses" Type="Self.Statuses" Multiplicity="1" />
+    <End Role="Fittings" Type="Self.Fittings" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Statuses">
+        <PropertyRef Name="StatusID" />
+      </Principal>
+      <Dependent Role="Fittings">
+        <PropertyRef Name="StatusID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Maintenan__Statu__5812160E">
+    <End Role="Statuses" Type="Self.Statuses" Multiplicity="1" />
+    <End Role="MaintenanceRequests" Type="Self.MaintenanceRequests" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Statuses">
+        <PropertyRef Name="StatusID" />
+      </Principal>
+      <Dependent Role="MaintenanceRequests">
+        <PropertyRef Name="StatusID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__MaterialS__Mater__4BAC3F29">
+    <End Role="Materials" Type="Self.Materials" Multiplicity="1" />
+    <End Role="MaterialSupplies" Type="Self.MaterialSupplies" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Materials">
+        <PropertyRef Name="MaterialID" />
+      </Principal>
+      <Dependent Role="MaterialSupplies">
+        <PropertyRef Name="MaterialID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__MaterialU__Mater__6E01572D">
+    <End Role="Materials" Type="Self.Materials" Multiplicity="1" />
+    <End Role="MaterialUsage" Type="Self.MaterialUsage" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Materials">
+        <PropertyRef Name="MaterialID" />
+      </Principal>
+      <Dependent Role="MaterialUsage">
+        <PropertyRef Name="MaterialID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Orders__Material__60A75C0F">
+    <End Role="Materials" Type="Self.Materials" Multiplicity="1" />
+    <End Role="Orders" Type="Self.Orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Materials">
+        <PropertyRef Name="MaterialID" />
+      </Principal>
+      <Dependent Role="Orders">
+        <PropertyRef Name="MaterialID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__MaterialS__Suppl__4CA06362">
+    <End Role="Suppliers" Type="Self.Suppliers" Multiplicity="1" />
+    <End Role="MaterialSupplies" Type="Self.MaterialSupplies" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Suppliers">
+        <PropertyRef Name="SupplierID" />
+      </Principal>
+      <Dependent Role="MaterialSupplies">
+        <PropertyRef Name="SupplierID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__MaterialU__Order__6D0D32F4">
+    <End Role="Orders" Type="Self.Orders" Multiplicity="1" />
+    <End Role="MaterialUsage" Type="Self.MaterialUsage" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Orders">
+        <PropertyRef Name="OrderID" />
+      </Principal>
+      <Dependent Role="MaterialUsage">
+        <PropertyRef Name="OrderID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Orders__ModelID__5FB337D6">
+    <End Role="Models" Type="Self.Models" Multiplicity="0..1" />
+    <End Role="Orders" Type="Self.Orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Models">
+        <PropertyRef Name="ModelID" />
+      </Principal>
+      <Dependent Role="Orders">
+        <PropertyRef Name="ModelID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__OrderAssi__Order__693CA210">
+    <End Role="Orders" Type="Self.Orders" Multiplicity="1" />
+    <End Role="OrderAssignments" Type="Self.OrderAssignments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Orders">
+        <PropertyRef Name="OrderID" />
+      </Principal>
+      <Dependent Role="OrderAssignments">
+        <PropertyRef Name="OrderID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Orders__StatusID__619B8048">
+    <End Role="Statuses" Type="Self.Statuses" Multiplicity="1" />
+    <End Role="Orders" Type="Self.Orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Statuses">
+        <PropertyRef Name="StatusID" />
+      </Principal>
+      <Dependent Role="Orders">
+        <PropertyRef Name="StatusID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Users__RoleID__403A8C7D">
+    <End Role="Roles" Type="Self.Roles" Multiplicity="1" />
+    <End Role="Users" Type="Self.Users" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Roles">
+        <PropertyRef Name="RoleID" />
+      </Principal>
+      <Dependent Role="Users">
+        <PropertyRef Name="RoleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="AtelllEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Clients" EntityType="Self.Clients" />
+    <EntitySet Name="Employees" EntityType="Self.Employees" />
+    <EntitySet Name="Equipment" EntityType="Self.Equipment" />
+    <EntitySet Name="Fittings" EntityType="Self.Fittings" />
+    <EntitySet Name="MaintenanceRequests" EntityType="Self.MaintenanceRequests" />
+    <EntitySet Name="Materials" EntityType="Self.Materials" />
+    <EntitySet Name="MaterialSupplies" EntityType="Self.MaterialSupplies" />
+    <EntitySet Name="MaterialUsage" EntityType="Self.MaterialUsage" />
+    <EntitySet Name="Models" EntityType="Self.Models" />
+    <EntitySet Name="OrderAssignments" EntityType="Self.OrderAssignments" />
+    <EntitySet Name="Orders" EntityType="Self.Orders" />
+    <EntitySet Name="Positions" EntityType="Self.Positions" />
+    <EntitySet Name="Roles" EntityType="Self.Roles" />
+    <EntitySet Name="Statuses" EntityType="Self.Statuses" />
+    <EntitySet Name="Suppliers" EntityType="Self.Suppliers" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+    <EntitySet Name="Users" EntityType="Self.Users" />
+    <AssociationSet Name="FK__Clients__UserID__4316F928" Association="Self.FK__Clients__UserID__4316F928">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Clients" EntitySet="Clients" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Orders__ClientID__5EBF139D" Association="Self.FK__Orders__ClientID__5EBF139D">
+      <End Role="Clients" EntitySet="Clients" />
+      <End Role="Orders" EntitySet="Orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Employees__Posit__4F7CD00D" Association="Self.FK__Employees__Posit__4F7CD00D">
+      <End Role="Positions" EntitySet="Positions" />
+      <End Role="Employees" EntitySet="Employees" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Employees__UserI__5070F446" Association="Self.FK__Employees__UserI__5070F446">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Employees" EntitySet="Employees" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Maintenan__Assig__571DF1D5" Association="Self.FK__Maintenan__Assig__571DF1D5">
+      <End Role="Employees" EntitySet="Employees" />
+      <End Role="MaintenanceRequests" EntitySet="MaintenanceRequests" />
+    </AssociationSet>
+    <AssociationSet Name="FK__OrderAssi__Emplo__6A30C649" Association="Self.FK__OrderAssi__Emplo__6A30C649">
+      <End Role="Employees" EntitySet="Employees" />
+      <End Role="OrderAssignments" EntitySet="OrderAssignments" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Equipment__Statu__534D60F1" Association="Self.FK__Equipment__Statu__534D60F1">
+      <End Role="Statuses" EntitySet="Statuses" />
+      <End Role="Equipment" EntitySet="Equipment" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Maintenan__Equip__5629CD9C" Association="Self.FK__Maintenan__Equip__5629CD9C">
+      <End Role="Equipment" EntitySet="Equipment" />
+      <End Role="MaintenanceRequests" EntitySet="MaintenanceRequests" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Fittings__OrderI__6477ECF3" Association="Self.FK__Fittings__OrderI__6477ECF3">
+      <End Role="Orders" EntitySet="Orders" />
+      <End Role="Fittings" EntitySet="Fittings" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Fittings__Status__656C112C" Association="Self.FK__Fittings__Status__656C112C">
+      <End Role="Statuses" EntitySet="Statuses" />
+      <End Role="Fittings" EntitySet="Fittings" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Maintenan__Statu__5812160E" Association="Self.FK__Maintenan__Statu__5812160E">
+      <End Role="Statuses" EntitySet="Statuses" />
+      <End Role="MaintenanceRequests" EntitySet="MaintenanceRequests" />
+    </AssociationSet>
+    <AssociationSet Name="FK__MaterialS__Mater__4BAC3F29" Association="Self.FK__MaterialS__Mater__4BAC3F29">
+      <End Role="Materials" EntitySet="Materials" />
+      <End Role="MaterialSupplies" EntitySet="MaterialSupplies" />
+    </AssociationSet>
+    <AssociationSet Name="FK__MaterialU__Mater__6E01572D" Association="Self.FK__MaterialU__Mater__6E01572D">
+      <End Role="Materials" EntitySet="Materials" />
+      <End Role="MaterialUsage" EntitySet="MaterialUsage" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Orders__Material__60A75C0F" Association="Self.FK__Orders__Material__60A75C0F">
+      <End Role="Materials" EntitySet="Materials" />
+      <End Role="Orders" EntitySet="Orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK__MaterialS__Suppl__4CA06362" Association="Self.FK__MaterialS__Suppl__4CA06362">
+      <End Role="Suppliers" EntitySet="Suppliers" />
+      <End Role="MaterialSupplies" EntitySet="MaterialSupplies" />
+    </AssociationSet>
+    <AssociationSet Name="FK__MaterialU__Order__6D0D32F4" Association="Self.FK__MaterialU__Order__6D0D32F4">
+      <End Role="Orders" EntitySet="Orders" />
+      <End Role="MaterialUsage" EntitySet="MaterialUsage" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Orders__ModelID__5FB337D6" Association="Self.FK__Orders__ModelID__5FB337D6">
+      <End Role="Models" EntitySet="Models" />
+      <End Role="Orders" EntitySet="Orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK__OrderAssi__Order__693CA210" Association="Self.FK__OrderAssi__Order__693CA210">
+      <End Role="Orders" EntitySet="Orders" />
+      <End Role="OrderAssignments" EntitySet="OrderAssignments" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Orders__StatusID__619B8048" Association="Self.FK__Orders__StatusID__619B8048">
+      <End Role="Statuses" EntitySet="Statuses" />
+      <End Role="Orders" EntitySet="Orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Users__RoleID__403A8C7D" Association="Self.FK__Users__RoleID__403A8C7D">
+      <End Role="Roles" EntitySet="Roles" />
+      <End Role="Users" EntitySet="Users" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>
